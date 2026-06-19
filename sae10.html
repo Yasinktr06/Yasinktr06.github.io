@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SAE 3.01 – Prise connectée intelligente Wi-Fi | Yasin Karakus</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<nav>
+  <div class="container nav-flex">
+    <div class="logo"><a href="index.html" style="color:inherit">YK</a></div>
+    <ul class="nav-list">
+      <li><a href="index.html#about">À propos</a></li>
+      <li><a href="index.html#skills">Compétences</a></li>
+      <li><a href="index.html#parcours">Parcours</a></li>
+      <li><a href="index.html#projects">SAE</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="pdf/CV.pdf" download class="cv-link">CV ↓</a>
+    </div>
+    <button class="nav-toggle" aria-label="Menu">☰</button>
+  </div>
+</nav>
+
+<a href="index.html#projects" class="back-fab" aria-label="Retour aux SAE">←</a>
+
+<main class="sae-detail">
+  <div class="container">
+    <div class="detail-head reveal">
+      <span class="eyebrow">SAE 3.01</span>
+      <h1>Prise connectée intelligente Wi-Fi</h1>
+      <p class="detail-lead">Conception et réalisation d'une prise électrique pilotable à distance en Wi-Fi (type Chacon) : carte électronique autour d'un ESP8266, communication MQTT, et interface web pour commander les prises et lire la température.</p>
+      <div class="meta-row">
+        <span class="meta-chip">📅 Semestre 3</span>
+        <span class="meta-chip">🔌 IoT &amp; Réseau</span>
+        <span class="meta-chip">👥 Groupe de 4 (RT23-FA)</span>
+        <span class="meta-chip">⏱️ ~23 h</span>
+      </div>
+      <div class="sae-tags">
+        <span class="skill-tag">ESP8266</span>
+        <span class="skill-tag">MQTT</span>
+        <span class="skill-tag">Raspberry Pi</span>
+        <span class="skill-tag">Django</span>
+        <span class="skill-tag">DS18B20</span>
+        <span class="skill-tag">EasyEDA</span>
+      </div>
+    </div>
+
+    <div class="detail-body">
+
+      <section class="reveal">
+        <h2>Contexte et objectifs</h2>
+        <p>L'objectif de cette SAE était de concevoir, de A à Z, une prise électrique connectée en Wi-Fi équivalente à celles du commerce (modèle Chacon), capable d'allumer ou d'éteindre l'appareil qui y est branché à distance et de remonter son état en temps réel.</p>
+        <p>Le projet a été mené en groupe de 4 (Mehdi Nefzi, Lucas Herchuel, Nathanaël Friedrich et moi-même), avec une partie matérielle (électronique) et une partie logicielle (firmware, communication et interfaces) menées en parallèle.</p>
+      </section>
+
+      <div class="feature-box reveal">
+        <h4>🎯 Mission principale</h4>
+        <p>Proposer le schéma structurel de la carte, choisir des composants justifiés (taille, prix, consommation, Wi-Fi intégré), puis piloter la prise via MQTT depuis une interface web, avec retour d'état, commande groupée et mesure de température.</p>
+      </div>
+
+      <section class="reveal">
+        <h2>Cahier des charges</h2>
+        <ul class="skill-list">
+          <li><strong>Carte électronique</strong> — schéma structurel sous EasyEDA, choix des composants justifiés par ordre de priorité (encombrement, coût, consommation, Wi-Fi intégré).</li>
+          <li><strong>Commande locale</strong> — allumage/extinction via un bouton poussoir, avec une LED indiquant l'état, reflété sur les interfaces.</li>
+          <li><strong>Serveur web sur Raspberry Pi</strong> — piloter au moins 2 prises en ON/OFF avec retour d'état.</li>
+          <li><strong>Sécurité &amp; réseau</strong> — accès web protégé par login/mot de passe, broker MQTT privé hébergé sur le Raspberry Pi, et mode AP → STA pour choisir le réseau à la première installation.</li>
+          <li><strong>Fonctions avancées</strong> — bouton « tout allumer / tout éteindre » synchronisé, et mesure de température via un capteur DS18B20.</li>
+        </ul>
+      </section>
+
+      <section class="reveal">
+        <h2>Choix des composants</h2>
+        <p>Nous avons sélectionné des composants compacts et économiques, adaptés à une intégration dans le boîtier d'une prise :</p>
+        <div class="mono-block">
+          <strong>⚡ Alimentation — IRM-01-05</strong> : convertit le 220 V alternatif en 5 V continu pour l'ESP.<br>
+          <strong>🔁 Relais — G5Q-1A4-EL2-HA DC5</strong> : bobine 5 V DC, compatible avec une commande par transistor logique.<br>
+          <strong>🎚️ Transistor — SOT-23-3</strong> : commande directe par signal logique 3,3 V, et amplification du courant pour piloter le relais.<br>
+          <strong>📶 Microcontrôleur — ESP8266</strong> : Wi-Fi intégré, faible coût et faible consommation.
+        </div>
+      </section>
+
+      <section class="reveal">
+        <h2>Architecture de la solution</h2>
+        <div class="feature-grid">
+          <div class="gcard reveal">
+            <h3>🔌 La prise (ESP8266)</h3>
+            <p>Pilote le relais via le transistor, lit l'état du bouton et la température du DS18B20, et publie/souscrit les messages MQTT pour exposer et recevoir l'état.</p>
+          </div>
+          <div class="gcard reveal">
+            <h3>🍓 Raspberry Pi</h3>
+            <p>Héberge le broker MQTT privé et le serveur web. Centralise l'état des prises et fait le lien entre l'interface et les modules ESP8266.</p>
+          </div>
+          <div class="gcard reveal">
+            <h3>🖥️ Interface web (Django)</h3>
+            <p>Page de contrôle listant les prises, avec boutons ON/OFF, indicateur d'état coloré, affichage de la température et rafraîchissement automatique en AJAX.</p>
+          </div>
+          <div class="gcard reveal">
+            <h3>📱 Application Android</h3>
+            <p>Reprend les fonctionnalités de la page web pour piloter les prises depuis un smartphone, avec le même retour d'état en temps réel.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="reveal">
+        <h2>Ma contribution technique</h2>
+        <p>Je me suis particulièrement investi sur la partie communication et interface :</p>
+        <div class="mono-block">
+          <strong>📡 MQTT</strong> — mise en place du broker et des échanges (topic <code>prise1/etat</code>), souscription en Python avec la librairie <code>paho-mqtt</code>.<br>
+          <strong>🖥️ Interface Django</strong> — page de contrôle des prises (ON/OFF + retour d'état), affichage de la température et mise à jour automatique via <code>fetch</code> / JSON.<br>
+          <strong>🔧 Carte &amp; câblage</strong> — participation au schéma structurel sous EasyEDA et au choix des composants justifié.
+        </div>
+        <p>Le firmware de l'ESP8266 s'appuie sur la librairie <code>PubSubClient</code> pour MQTT, <code>WiFiManager</code> pour le passage en mode point d'accès lors de la première configuration, et la librairie Dallas pour le capteur de température DS18B20.</p>
+      </section>
+
+      <section class="reveal">
+        <h2>Compétences développées</h2>
+        <ul class="skill-list">
+          <li><strong>🔌 Électronique appliquée</strong> — lecture de datasheets, choix de composants et schéma structurel sous EasyEDA.</li>
+          <li><strong>📡 Communication IoT</strong> — protocole MQTT (broker, topics, publish/subscribe) entre objets et serveur.</li>
+          <li><strong>🖥️ Développement web</strong> — interface dynamique Django avec retour d'état en temps réel.</li>
+          <li><strong>🤝 Gestion de projet</strong> — répartition des tâches menées en parallèle au sein d'un groupe de 4.</li>
+        </ul>
+      </section>
+
+      <section class="reveal">
+        <h2>Bilan personnel</h2>
+        <p>Cette SAE est l'une des plus complètes de mon parcours : elle relie l'électronique, le réseau et le développement logiciel dans un objet connecté réel. Manipuler MQTT m'a fait comprendre concrètement comment communiquent les objets de l'IoT, et l'intégration matérielle/logicielle m'a appris à coordonner des briques très différentes pour qu'elles fonctionnent ensemble.</p>
+      </section>
+
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <p>© <span data-year>2025</span> Yasin Karakus</p>
+    <p>BUT R&amp;T — Cybersécurité</p>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

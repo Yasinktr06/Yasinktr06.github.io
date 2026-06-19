@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yasin Karakus — Cybersécurité &amp; Réseaux</title>
+  <meta name="description" content="Portfolio de Yasin Karakus, étudiant en BUT Réseaux & Télécommunications, parcours Cybersécurité." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="has-sidebar">
+
+<!-- ===================== SIDEBAR ===================== -->
+<aside class="sidebar">
+  <div class="side-id">
+    <div class="side-mono">YK</div>
+    <button class="side-bar-mobile" aria-label="Menu">☰</button>
+    <div class="side-name">Yasin<br>Karakus</div>
+    <div class="side-role">BUT R&amp;T · Cybersécurité</div>
+    <div class="side-status"><span class="dot"></span> alternance</div>
+  </div>
+
+  <nav class="side-nav">
+    <a href="#hero"><span class="ix">01</span> Accueil</a>
+    <a href="#about"><span class="ix">02</span> À propos</a>
+    <a href="#skills"><span class="ix">03</span> Compétences</a>
+    <a href="#parcours"><span class="ix">04</span> Parcours</a>
+    <a href="#projects"><span class="ix">05</span> SAE</a>
+    <a href="#contact"><span class="ix">06</span> Contact</a>
+  </nav>
+
+  <div class="side-foot">
+    <a href="CV.pdf" download class="cv">↓ Télécharger le CV</a>
+    <a href="mailto:yasin.karakus@uha.fr" class="mail">yasin.karakus@uha.fr</a>
+    <a href="mailto:y.karakus@cc-sundgau.fr" class="mail">y.karakus@cc-sundgau.fr</a>
+  </div>
+</aside>
+
+<!-- ===================== CONTENT ===================== -->
+<div class="content">
+
+  <!-- HERO -->
+  <header id="hero" class="block hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">// Portfolio — 2025/2026</span>
+          <h1>Je sécurise et je construis des <span class="k dec" data-decrypt="réseaux">réseaux</span>.</h1>
+          <p class="hero-lead">Étudiant en BUT Réseaux &amp; Télécommunications, parcours cybersécurité. J'apprends en construisant : infrastructures, systèmes et applications, du câble jusqu'au test d'intrusion.</p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">Explorer mes SAE →</a>
+            <a href="mailto:yasin.karakus@uha.fr" class="btn btn-ghost">Me contacter</a>
+          </div>
+        </div>
+
+        <div class="console reveal" aria-hidden="true">
+          <div class="console-bar"><span class="d d1"></span><span class="d d2"></span><span class="d d3"></span><span class="ttl">yasin@portfolio — ~</span></div>
+          <div class="console-body" id="console-out"></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap"><div class="divider"></div></div>
+
+  <!-- ABOUT -->
+  <section id="about" class="block">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">02 — Profil</span>
+        <h2>À propos</h2>
+      </div>
+      <div class="tabs reveal">
+        <button class="tab-btn active" data-tab="presentation">Présentation</button>
+        <button class="tab-btn" data-tab="langues">Langues</button>
+        <button class="tab-btn" data-tab="soft">Soft skills</button>
+        <button class="tab-btn" data-tab="passions">Passions</button>
+      </div>
+
+      <div class="tab-content active" id="presentation">
+        <div class="about-card reveal">
+          <img class="avatar" src="img/avatar.jpg" alt="Yasin Karakus"
+               onerror="this.outerHTML='&lt;div class=&quot;avatar-fallback&quot;&gt;YK&lt;/div&gt;'" />
+          <p>Je m'appelle <strong>Yasin Karakus</strong>, étudiant en BUT Réseaux &amp; Télécommunications, parcours <strong>Cybersécurité</strong>. J'aime comprendre comment les systèmes fonctionnent en profondeur et relever des défis techniques concrets — en cours comme sur le terrain en alternance. Mon objectif : l'ingénierie réseau et la cybersécurité.</p>
+        </div>
+      </div>
+      <div class="tab-content" id="langues">
+        <div class="card-list">
+          <div class="mini-card reveal"><span class="flag">🇫🇷</span><h3>Français</h3><p>Langue maternelle</p></div>
+          <div class="mini-card reveal"><span class="flag">🇬🇧</span><h3>Anglais</h3><p>Niveau B2</p></div>
+          <div class="mini-card reveal"><span class="flag">🇹🇷</span><h3>Turc</h3><p>Langue maternelle</p></div>
+        </div>
+      </div>
+      <div class="tab-content" id="soft">
+        <div class="card-list">
+          <div class="mini-card reveal"><h3>Communication</h3><p>vulgariser le technique</p></div>
+          <div class="mini-card reveal"><h3>Travail en équipe</h3><p>projets collaboratifs</p></div>
+          <div class="mini-card reveal"><h3>Adaptabilité</h3><p>cours &amp; entreprise</p></div>
+          <div class="mini-card reveal"><h3>Rigueur</h3><p>méthode &amp; doc</p></div>
+        </div>
+      </div>
+      <div class="tab-content" id="passions">
+        <div class="card-list">
+          <div class="mini-card reveal"><h3>Jeux vidéo</h3><p>stratégie &amp; réseau</p></div>
+          <div class="mini-card reveal"><h3>Voyages</h3><p>découvrir, apprendre</p></div>
+          <div class="mini-card reveal"><h3>Sports</h3><p>discipline</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap"><div class="divider"></div></div>
+
+  <!-- SKILLS -->
+  <section id="skills" class="block">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">03 — Stack</span>
+        <h2>Compétences techniques</h2>
+        <p>Les outils et langages que je manipule au fil des SAE et de l'alternance.</p>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-col reveal" style="--sem:var(--indigo)">
+          <h3>Réseau &amp; Sécurité</h3>
+          <ul><li>TCP/IP · VLAN · routage</li><li>GNS3 · Packet Tracer · EVE-NG</li><li>Wireshark · ACL · DHCP</li><li>pfSense · OpenVPN · MPLS</li></ul>
+        </div>
+        <div class="skill-col reveal" style="--sem:var(--teal)">
+          <h3>Systèmes</h3>
+          <ul><li>Windows Server (AD DS)</li><li>Linux (Debian)</li><li>Proxmox · virtualisation</li><li>PowerShell · Bash</li></ul>
+        </div>
+        <div class="skill-col reveal" style="--sem:var(--coral)">
+          <h3>Programmation</h3>
+          <ul><li>Python</li><li>C</li><li>Java</li></ul>
+        </div>
+        <div class="skill-col reveal" style="--sem:var(--gold)">
+          <h3>Web &amp; Données</h3>
+          <ul><li>HTML / CSS / JS</li><li>Django</li><li>MySQL / MariaDB</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap"><div class="divider"></div></div>
+
+  <!-- PARCOURS -->
+  <section id="parcours" class="block">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">04 — Parcours</span>
+        <h2>Alternance &amp; diplômes</h2>
+      </div>
+      <div class="alt-band reveal">
+        <div class="alt-icon">🏛️</div>
+        <div>
+          <span class="tag-mono">2025 — 2027 · En cours</span>
+          <h3>Alternance — Service Informatique</h3>
+          <p>Apprenti au sein du service informatique d'une collectivité territoriale en Alsace, en parallèle du BUT R&amp;T. J'interviens sur l'administration et la sécurisation de l'infrastructure (réseau, systèmes, postes et serveurs).</p>
+        </div>
+      </div>
+      <div class="diploma reveal">
+        <h3>Baccalauréat</h3>
+        <p class="school">Lycée épiscopal de Zillisheim · 2024</p>
+        <div class="proof-img">
+          <img src="bac.jpg" alt="Relevé de notes du baccalauréat"
+               onerror="this.parentElement.innerHTML='&lt;div style=&quot;padding:30px;text-align:center;font-family:var(--mono);color:var(--faint)&quot;&gt;🎓 img/bac.jpg&lt;/div&gt;'" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap"><div class="divider"></div></div>
+
+  <!-- PROJECTS / SAE LEDGER -->
+  <section id="projects" class="block">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">05 — Réalisations</span>
+        <h2>Situations d'Apprentissage</h2>
+        <p>Mes projets pédagogiques, classés par semestre et code couleur. Chaque fiche détaille le contexte, les compétences et les livrables.</p>
+      </div>
+
+      <!-- SEM 1 -->
+      <div class="sem-group" style="--sem:var(--indigo)">
+        <div class="sem-head reveal"><span class="pill">Semestre 1</span><span class="cap">Fondations</span><span class="ln"></span></div>
+
+        <a href="sae1.html" class="sae-row reveal"><div class="sae-num">1.01<small>SAE</small></div><div class="sae-main"><h3>Hygiène informatique</h3><p>Vidéo de sensibilisation à la cybersécurité, basée sur l'étude des attaques courantes et des bonnes pratiques.</p><div class="sae-tags"><span class="skill-tag">Cybersécurité</span><span class="skill-tag">Vulgarisation</span></div></div><div class="sae-go">→</div></a>
+        <a href="sae2.html" class="sae-row reveal"><div class="sae-num">1.02<small>SAE</small></div><div class="sae-main"><h3>S'initier aux réseaux</h3><p>Câblage Ethernet, adressage IP, analyse de trafic et diagnostic réseau.</p><div class="sae-tags"><span class="skill-tag">TCP/IP</span><span class="skill-tag">Wireshark</span></div></div><div class="sae-go">→</div></a>
+        <a href="sae3.html" class="sae-row reveal"><div class="sae-num">1.03<small>SAE</small></div><div class="sae-main"><h3>Mesures réseaux sans fil</h3><p>Déploiement et analyse Wi-Fi : simulation Packet Tracer et heatmap de couverture.</p><div class="sae-tags"><span class="skill-tag">Wi-Fi</span><span class="skill-tag">Heatmap</span></div></div><div class="sae-go">→</div></a>
+        <a href="sae4.html" class="sae-row reveal"><div class="sae-num">1.04<small>SAE</small></div><div class="sae-main"><h3>Se présenter sur Internet</h3><p>CV web responsive en HTML5 sémantique et CSS3, navigation par ancres.</p><div class="sae-tags"><span class="skill-tag">HTML/CSS</span><span class="skill-tag">Responsive</span></div></div><div class="sae-go">→</div></a>
+        <a href="sae5.html" class="sae-row reveal"><div class="sae-num">1.05<small>SAE</small></div><div class="sae-main"><h3>Traiter des données</h3><p>Scripts PowerShell pour extraire, filtrer et présenter des données de logs système.</p><div class="sae-tags"><span class="skill-tag">PowerShell</span><span class="skill-tag">Logs</span></div></div><div class="sae-go">→</div></a>
+      </div>
+
+      <!-- SEM 2 -->
+      <div class="sem-group" style="--sem:var(--teal)">
+        <div class="sem-head reveal"><span class="pill">Semestre 2</span><span class="cap">Mise en pratique</span><span class="ln"></span></div>
+
+        <a href="sae6.html" class="sae-row reveal"><div class="sae-num">2.01<small>SAE</small></div><div class="sae-main"><h3>Construire un réseau</h3><p>LAN complet : VLAN, routage inter-VLAN, RIP v2, ACL et DHCP sous GNS3.</p><div class="sae-tags"><span class="skill-tag">VLAN</span><span class="skill-tag">GNS3</span></div></div><div class="sae-go">→</div></a>
+        <a href="sae7.html" class="sae-row reveal"><div class="sae-num">2.02<small>SAE</small></div><div class="sae-main"><h3>Web Radio ESP32</h3><p>Radio internet portable à base d'ESP32 et codec VS1053, pilotée via MQTT.</p><div class="sae-tags"><span class="skill-tag">ESP32</span><span class="skill-tag">MQTT</span></div></div><div class="sae-go">→</div></a>
+        <a href="sae8.html" class="sae-row reveal"><div class="sae-num">2.03<small>SAE</small></div><div class="sae-main"><h3>Solution web pour entreprise</h3><p>Application de gestion d'une ludothèque en Django + MariaDB. <em>(page en anglais)</em></p><div class="sae-tags"><span class="skill-tag">Django</span><span class="skill-tag">MariaDB</span></div></div><div class="sae-go">→</div></a>
+      </div>
+
+      <!-- SEM 3 -->
+      <div class="sem-group" style="--sem:var(--coral)">
+        <div class="sem-head reveal"><span class="pill">Semestre 3</span><span class="cap">Spécialisation</span><span class="ln"></span></div>
+
+        <a href="sae10.html" class="sae-row reveal"><div class="sae-num">3.01<small>SAE</small></div><div class="sae-main"><h3>Prise connectée Wi-Fi</h3><p>Prise électrique intelligente : carte ESP8266, MQTT et interface web (ON/OFF, température).</p><div class="sae-tags"><span class="skill-tag">ESP8266</span><span class="skill-tag">MQTT</span><span class="skill-tag">Django</span></div></div><div class="sae-go">→</div></a>
+        <a href="sae9.html" class="sae-row reveal"><div class="sae-num">3.02<small>SAE</small></div><div class="sae-main"><h3>Applications communicantes</h3><p>Réseau distribué de routage en oignon : messagerie anonyme entre clients, inspirée de Tor.</p><div class="sae-tags"><span class="skill-tag">Python</span><span class="skill-tag">Sockets</span><span class="skill-tag">Chiffrement</span></div></div><div class="sae-go">→</div></a>
+        <a href="sae11.html" class="sae-row reveal"><div class="sae-num">3.03<small>SAE</small></div><div class="sae-main"><h3>Réseau multi-sites</h3><p>Intégration réseau sur 3 sites : LAN hiérarchique, services DNS/Web/Mail/AD et MPLS-VPN inter-AS sur EVE-NG.</p><div class="sae-tags"><span class="skill-tag">MPLS-VPN</span><span class="skill-tag">BGP</span><span class="skill-tag">VRRP</span></div></div><div class="sae-go">→</div></a>
+        <a href="sae12.html" class="sae-row reveal"><div class="sae-num">3.04<small>SAE</small></div><div class="sae-main"><h3>Découvrir le pentesting</h3><p>Introduction au test d'intrusion via Root-Me : OSINT, cassage de mots de passe, cloud AWS, failles web.</p><div class="sae-tags"><span class="skill-tag">OSINT</span><span class="skill-tag">Root-Me</span><span class="skill-tag">Kali Linux</span></div></div><div class="sae-go">→</div></a>
+
+        <div class="sae-row upcoming reveal"><div class="sae-num">4.01<small>À VENIR</small></div><div class="sae-main"><h3>Infrastructure virtualisée</h3><p>Système d'information complet sous Proxmox (pfSense, Windows Server, services Linux).</p><span class="badge-soon">● En cours</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap"><div class="divider"></div></div>
+
+  <!-- CONTACT -->
+  <section id="contact" class="block">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">06 — Contact</span>
+        <h2>Me contacter</h2>
+        <p>Une question, une opportunité d'alternance ou de stage ? Écrivez-moi.</p>
+      </div>
+      <div class="contact-cards">
+        <a href="mailto:yasin.karakus@uha.fr" class="mail-card reveal">
+          <div class="ic">@</div>
+          <div><div class="lbl">Email universitaire</div><div class="addr">yasin.karakus@uha.fr</div></div>
+        </a>
+        <a href="mailto:y.karakus@cc-sundgau.fr" class="mail-card work reveal">
+          <div class="ic">@</div>
+          <div><div class="lbl">Email professionnel</div><div class="addr">y.karakus@cc-sundgau.fr</div></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="deck-foot">
+    <div class="wrap">
+      <p>© <span data-year>2025</span> Yasin Karakus</p>
+      <p>BUT Réseaux &amp; Télécommunications — Cybersécurité</p>
+    </div>
+  </footer>
+
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>

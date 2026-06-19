@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SAE 2.02 – Web Radio ESP32 | Yasin Karakus</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<nav>
+  <div class="container nav-flex">
+    <div class="logo"><a href="index.html" style="color:inherit">YK</a></div>
+    <ul class="nav-list">
+      <li><a href="index.html#about">À propos</a></li>
+      <li><a href="index.html#skills">Compétences</a></li>
+      <li><a href="index.html#parcours">Parcours</a></li>
+      <li><a href="index.html#projects">SAE</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="pdf/CV.pdf" download class="cv-link">CV ↓</a>
+    </div>
+    <button class="nav-toggle" aria-label="Menu">☰</button>
+  </div>
+</nav>
+
+<a href="index.html#projects" class="back-fab" aria-label="Retour aux SAE">←</a>
+
+<main class="sae-detail">
+  <div class="container">
+    <div class="detail-head reveal">
+      <span class="eyebrow">SAE 2.02</span>
+      <h1>Web Radio ESP32</h1>
+      <p class="detail-lead">Développement d&#x27;une radio internet portable lisant des flux MP3/AAC, à base d&#x27;une carte Adafruit HUZZAH32 ESP32 couplée à un codec audio VS1053.</p>
+      <div class="meta-row"><span class="meta-chip">📅 Semestre 2</span><span class="meta-chip">🔌 IoT</span><span class="meta-chip">👥 Groupe</span><span class="meta-chip">🎧 Embarqué</span></div>
+      <div class="sae-tags"><span class="skill-tag">ESP32</span><span class="skill-tag">VS1053</span><span class="skill-tag">MQTT</span><span class="skill-tag">Wi-Fi</span><span class="skill-tag">Arduino C++</span></div>
+    </div>
+
+    <div class="detail-body">
+<section class="reveal">
+  <h2>Contexte et objectifs</h2>
+  <p>Cette SAE consistait à développer une radio internet portable capable de lire des stations en MP3 ou AAC. Le projet utilise une carte Adafruit HUZZAH32 ESP32 couplée à un codec audio VS1053 pour décoder et diffuser le son via casque ou haut-parleurs.</p>
+</section>
+<div class="feature-box reveal"><h4>🎯 Objectif principal</h4><p>Créer un lecteur radio internet autonome avec contrôle distant via smartphone — gestion du volume, de la tonalité et des effets audio — le tout programmé en C++ sur l'IDE Arduino.</p></div>
+<section class="reveal">
+  <h2>Compétences développées</h2>
+  <ul class="skill-list"><li><strong>ESP32</strong> — microcontrôleur pour le projet IoT et gestion des E/S.</li><li><strong>VS1053</strong> — configuration du codec audio pour décoder les flux MP3/AAC.</li><li><strong>MQTT</strong> — contrôle à distance via smartphone.</li><li><strong>Wi-Fi</strong> — réception des flux audio.</li><li><strong>Arduino IDE</strong> — programmation en C++.</li></ul>
+</section>
+<div class="deliver-box reveal"><h4>🎧 Livrable final</h4><p>Un lecteur de radio internet fonctionnel, contrôlé à distance via une application smartphone, utilisant l'ESP32 et un codec VS1053 pour la lecture des flux MP3/AAC.</p></div>
+<section class="reveal">
+  <h2>Bilan personnel</h2>
+  <p>J'ai développé un projet IoT complet autour de l'ESP32, appris à utiliser MQTT pour piloter un dispositif à distance et intégré un codec audio pour une diffusion sans fil.</p>
+</section>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <p>© <span data-year>2025</span> Yasin Karakus</p>
+    <p>BUT R&amp;T — Cybersécurité</p>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

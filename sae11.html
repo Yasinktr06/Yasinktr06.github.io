@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SAE 3.03 – Concevoir un réseau multi-sites | Yasin Karakus</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<nav>
+  <div class="container nav-flex">
+    <div class="logo"><a href="index.html" style="color:inherit">YK</a></div>
+    <ul class="nav-list">
+      <li><a href="index.html#about">À propos</a></li>
+      <li><a href="index.html#skills">Compétences</a></li>
+      <li><a href="index.html#parcours">Parcours</a></li>
+      <li><a href="index.html#projects">SAE</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="pdf/CV.pdf" download class="cv-link">CV ↓</a>
+    </div>
+    <button class="nav-toggle" aria-label="Menu">☰</button>
+  </div>
+</nav>
+
+<a href="index.html#projects" class="back-fab" aria-label="Retour aux SAE">←</a>
+
+<main class="sae-detail">
+  <div class="container">
+    <div class="detail-head reveal">
+      <span class="eyebrow">SAE 3.03</span>
+      <h1>Concevoir un réseau multi-sites</h1>
+      <p class="detail-lead">Jouer le rôle d'intégrateur réseau pour deux entreprises e-commerce réparties sur trois sites (Strasbourg, Nancy, Metz) : concevoir une architecture LAN hiérarchique, déployer les services réseau, et interconnecter les sites via un MPLS-VPN à travers un opérateur simulé sur EVE-NG.</p>
+      <div class="meta-row">
+        <span class="meta-chip">📅 Semestre 3</span>
+        <span class="meta-chip">🌐 Réseau &amp; Services</span>
+        <span class="meta-chip">👥 Groupe</span>
+        <span class="meta-chip">🧪 EVE-NG</span>
+      </div>
+      <div class="sae-tags">
+        <span class="skill-tag">VLAN / VRRP</span>
+        <span class="skill-tag">MPLS-VPN</span>
+        <span class="skill-tag">BGP / MP-BGP</span>
+        <span class="skill-tag">DNS / Apache</span>
+        <span class="skill-tag">EVE-NG</span>
+        <span class="skill-tag">Windows Server</span>
+      </div>
+    </div>
+
+    <div class="detail-body">
+
+      <section class="reveal">
+        <h2>Contexte et objectifs</h2>
+        <p>L'objectif de cette SAE était de concevoir et de déployer, de bout en bout, l'infrastructure réseau de deux entreprises e-commerce présentes sur trois sites géographiques. Il fallait penser à la fois la partie locale (réseaux d'établissement résilients) et la partie opérateur (interconnexion des sites), comme le ferait un véritable intégrateur réseau.</p>
+        <p>L'ensemble a été conçu et validé en simulation sur <strong>EVE-NG</strong>, ce qui permet de monter une topologie réaliste mêlant routeurs, commutateurs et serveurs.</p>
+      </section>
+
+      <div class="feature-box reveal">
+        <h4>🎯 Mission principale</h4>
+        <p>Livrer une architecture multi-sites complète : des LAN commutés redondants, l'ensemble des services réseau (DNS, Web, Mail, annuaire), et une interconnexion inter-sites sécurisée et cloisonnée par site grâce à un MPLS-VPN inter-AS opéré par un FAI simulé.</p>
+      </div>
+
+      <section class="reveal">
+        <h2>Architecture mise en place</h2>
+        <div class="feature-grid">
+          <div class="gcard reveal">
+            <h3>🏢 LAN hiérarchique</h3>
+            <p>Réseaux d'entreprise segmentés en VLAN, avec une architecture commutée redondante (MST pour le spanning-tree) et VRRP pour la haute disponibilité de la passerelle.</p>
+          </div>
+          <div class="gcard reveal">
+            <h3>🗄️ Services réseau</h3>
+            <p>Déploiement des services essentiels : DNS, serveur Web (Apache), messagerie et annuaire Active Directory côté Windows Server.</p>
+          </div>
+          <div class="gcard reveal">
+            <h3>🔗 Cœur opérateur</h3>
+            <p>Interconnexion des sites via un MPLS-VPN : isolation des clients par VRF, et diffusion des routes par MP-BGP à travers le réseau du FAI simulé.</p>
+          </div>
+          <div class="gcard reveal">
+            <h3>🛡️ Inter-AS &amp; filtrage</h3>
+            <p>Mise en place de Route-Reflectors BGP et de politiques de filtrage des routes inter-AS pour ne propager que ce qui doit l'être entre les domaines.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="reveal">
+        <h2>Compétences développées</h2>
+        <ul class="skill-list">
+          <li><strong>Commutation avancée</strong> — VLAN, MST et VRRP pour un LAN redondant et résilient.</li>
+          <li><strong>Routage opérateur</strong> — MPLS, VRF et MP-BGP pour un VPN de niveau 3 entre sites.</li>
+          <li><strong>BGP inter-AS</strong> — Route-Reflectors et filtrage de routes entre systèmes autonomes.</li>
+          <li><strong>Services d'infrastructure</strong> — DNS, Web (Apache), messagerie et Active Directory.</li>
+          <li><strong>Simulation</strong> — montage et validation d'une topologie complète sous EVE-NG.</li>
+        </ul>
+      </section>
+
+      <section class="reveal">
+        <h2>Bilan personnel</h2>
+        <p>Cette SAE m'a fait passer du réseau « local » au réseau « opérateur » : comprendre comment des sites distants sont réellement reliés et cloisonnés à travers un cœur MPLS a été particulièrement formateur. Coordonner la couche d'accès, les services et le routage inter-AS dans une même maquette m'a appris à raisonner sur une infrastructure complète plutôt que sur des briques isolées.</p>
+      </section>
+
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <p>© <span data-year>2025</span> Yasin Karakus</p>
+    <p>BUT R&amp;T — Cybersécurité</p>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
